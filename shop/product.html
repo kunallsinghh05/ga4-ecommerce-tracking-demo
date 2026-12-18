@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Product | Numbat and Nib</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="notice" data-testid="practice-notice">Practice project. Not a real shop. Nothing is for sale.</p>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" data-testid="nav-home">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 3 H24 L27 14 L16 30 L5 14 Z" fill="#c9862b"/><path d="M16 15 V29" stroke="#183a2c" stroke-width="2"/><circle cx="16" cy="14" r="2.6" fill="#183a2c"/></svg>
+        <span>Numbat <em>and</em> Nib</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html" data-testid="nav-shop">Shop</a></li>
+          <li><a href="orders.html" data-testid="nav-orders">Order list</a></li>
+          <li><a href="cart.html" data-testid="nav-cart">Cart <span class="cart-count" data-testid="cart-count">0</span><span class="visually-hidden"> items</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <a class="back" id="back-link" href="index.html" data-testid="back-to-list">← Back to All products</a>
+
+    <div id="product-missing" hidden>
+      <h1>Product not found</h1>
+      <p>We couldn't find that product. <a href="index.html">See all products</a>.</p>
+    </div>
+
+    <div class="product" id="product-area" data-testid="product-detail" hidden>
+      <div id="product-art"></div>
+      <div>
+        <h1 id="product-name" data-testid="product-name"></h1>
+        <p class="card-meta" id="product-category" data-testid="product-category"></p>
+        <p class="price" id="product-price" data-testid="product-price"></p>
+        <p id="product-description"></p>
+
+        <form id="add-form" novalidate>
+          <label class="field-label" for="qty-input">Quantity</label>
+          <div class="qty-picker">
+            <button type="button" class="qty-btn" id="qty-decrease" data-testid="qty-decrease" aria-label="Decrease quantity">−</button>
+            <input type="number" id="qty-input" data-testid="qty-input" inputmode="numeric" min="1" max="10" step="1" value="1">
+            <button type="button" class="qty-btn" id="qty-increase" data-testid="qty-increase" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="submit" class="primary" data-testid="add-to-cart">Add to cart</button>
+        </form>
+        <p class="message" id="add-message" data-testid="add-message" role="status"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>Numbat and Nib is a made-up shop for a practice project. No products, payments or deliveries are real.</p></div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/product-art.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/page-product.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Thank you | Numbat and Nib</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="notice" data-testid="practice-notice">Practice project. Not a real shop. Nothing is for sale.</p>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" data-testid="nav-home">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 3 H24 L27 14 L16 30 L5 14 Z" fill="#c9862b"/><path d="M16 15 V29" stroke="#183a2c" stroke-width="2"/><circle cx="16" cy="14" r="2.6" fill="#183a2c"/></svg>
+        <span>Numbat <em>and</em> Nib</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html" data-testid="nav-shop">Shop</a></li>
+          <li><a href="orders.html" data-testid="nav-orders">Order list</a></li>
+          <li><a href="cart.html" data-testid="nav-cart">Cart <span class="cart-count" data-testid="cart-count">0</span><span class="visually-hidden"> items</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div id="order-missing" data-testid="order-missing" hidden>
+      <h1>Order not found</h1>
+      <p>We couldn't find that order in this browser. <a href="orders.html">See the order list</a>.</p>
+    </div>
+
+    <div id="order-area" hidden>
+      <h1>Thank you</h1>
+      <p>Your order number is <span class="order-number" id="order-number" data-testid="order-number"></span></p>
+      <dl class="totals">
+        <dt>Product total</dt><dd id="order-product-total" data-testid="order-product-total"></dd>
+        <dt>Shipping (<span id="order-shipping-option" data-testid="order-shipping-option"></span>)</dt><dd id="order-shipping" data-testid="order-shipping"></dd>
+        <dt>Grand total</dt><dd id="order-grand-total" data-testid="order-grand-total"></dd>
+        <dt>Payment type</dt><dd id="order-payment-type" data-testid="order-payment-type"></dd>
+      </dl>
+      <p class="small">This was a pretend order. Nothing will be charged or sent.</p>
+      <div class="actions">
+        <a href="index.html" class="button primary" data-testid="keep-shopping">Keep shopping</a>
+        <a href="orders.html" class="button" data-testid="view-orders">See the order list</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>Numbat and Nib is a made-up shop for a practice project. No products, payments or deliveries are real.</p></div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/page-thank-you.js"></script>
+</body>
+</html>

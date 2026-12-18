@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Checkout | Numbat and Nib</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <p class="notice" data-testid="practice-notice">Practice project. Not a real shop. Nothing is for sale.</p>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" data-testid="nav-home">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 3 H24 L27 14 L16 30 L5 14 Z" fill="#c9862b"/><path d="M16 15 V29" stroke="#183a2c" stroke-width="2"/><circle cx="16" cy="14" r="2.6" fill="#183a2c"/></svg>
+        <span>Numbat <em>and</em> Nib</span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav">
+          <li><a href="index.html" data-testid="nav-shop">Shop</a></li>
+          <li><a href="orders.html" data-testid="nav-orders">Order list</a></li>
+          <li><a href="cart.html" data-testid="nav-cart">Cart <span class="cart-count" data-testid="cart-count">0</span><span class="visually-hidden"> items</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <h1>Checkout</h1>
+
+    <div id="checkout-empty" data-testid="checkout-empty" hidden>
+      <p>Your cart is empty, so there is nothing to check out.</p>
+      <p><a href="index.html" class="button">Browse products</a></p>
+    </div>
+
+    <div class="checkout" id="checkout-area" hidden>
+      <div>
+        <section class="step" id="step-shipping" aria-labelledby="shipping-heading">
+          <form id="shipping-form" novalidate>
+            <fieldset>
+              <legend><span id="shipping-heading" tabindex="-1">Step 1 of 2: Shipping</span></legend>
+              <div id="shipping-options"></div>
+            </fieldset>
+            <p class="error-text" id="shipping-error" data-testid="shipping-error" role="alert" hidden></p>
+            <div class="actions">
+              <a href="cart.html" data-testid="back-to-cart">Back to cart</a>
+              <button type="submit" class="primary" data-testid="shipping-continue">Continue to payment</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="step" id="step-payment" aria-labelledby="payment-heading" hidden>
+          <p>Shipping: <strong id="chosen-shipping" data-testid="chosen-shipping"></strong>
+            <button type="button" class="link-button" id="change-shipping" data-testid="change-shipping">Change</button></p>
+          <form id="payment-form" novalidate>
+            <fieldset>
+              <legend><span id="payment-heading" tabindex="-1">Step 2 of 2: Payment type</span></legend>
+              <p class="small">This is a pretend payment. No card or account details are needed.</p>
+              <div id="payment-options"></div>
+            </fieldset>
+            <p class="error-text" id="payment-error" data-testid="payment-error" role="alert" hidden></p>
+            <button type="submit" class="primary" id="place-order" data-testid="place-order">Place order</button>
+          </form>
+        </section>
+      </div>
+
+      <aside class="summary" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Order summary</h2>
+        <ul class="summary-list" id="summary-items" data-testid="summary-items"></ul>
+        <p class="summary-row"><span>Product total</span><span data-testid="summary-product-total" id="summary-product-total"></span></p>
+        <p class="summary-row"><span>Shipping</span><span data-testid="summary-shipping" id="summary-shipping"></span></p>
+        <p class="summary-row total"><span>Total</span><span data-testid="summary-grand-total" id="summary-grand-total"></span></p>
+        <p class="small">Prices include GST.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><p>Numbat and Nib is a made-up shop for a practice project. No products, payments or deliveries are real.</p></div>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/orders.js"></script>
+  <script src="js/page-checkout.js"></script>
+</body>
+</html>

@@ -17,4 +17,8 @@
   document.getElementById('order-shipping').textContent = formatCents(order.shippingChargeCents);
   document.getElementById('order-grand-total').textContent = formatCents(getOrderGrandTotalCents(order));
   document.getElementById('order-payment-type').textContent = order.paymentType;
+
+  // Tracking: send the purchase from the saved order. trackPurchase remembers which
+  // order numbers were already sent, so a refresh or reopen never sends it twice.
+  trackPurchase(order);
 })();

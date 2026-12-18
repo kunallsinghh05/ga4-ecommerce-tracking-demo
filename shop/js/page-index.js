@@ -43,4 +43,14 @@
       el('p', { class: 'price', 'data-testid': 'product-price-' + product.id }, formatCents(product.priceCents))
     ]));
   });
+
+  // Tracking: the list was shown, with every product on the page.
+  trackViewItemList(list, products);
+
+  // Tracking: a product in the list was clicked.
+  grid.addEventListener('click', function (event) {
+    const link = event.target.closest('a[data-item-id]');
+    if (!link) return;
+    trackSelectItem(list, getProductById(link.getAttribute('data-item-id')));
+  });
 })();

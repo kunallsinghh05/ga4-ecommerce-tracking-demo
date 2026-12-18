@@ -11,6 +11,9 @@
   }
   document.getElementById('checkout-area').hidden = false;
 
+  // Tracking: checkout started, with the cart as it is right now.
+  trackBeginCheckout(lines);
+
   const shippingForm = document.getElementById('shipping-form');
   const paymentForm = document.getElementById('payment-form');
   const placeButton = document.getElementById('place-order');
@@ -70,6 +73,7 @@
     }
     showError('shipping-error', '');
     chosenShipping = getShippingOption(picked.value);
+    trackAddShippingInfo(getCartLines(), chosenShipping.name); // Tracking: valid shipping choice
     showTotals(chosenShipping);
     document.getElementById('chosen-shipping').textContent =
       chosenShipping.name + ' (' + formatCents(chosenShipping.priceCents) + ')';
@@ -101,6 +105,10 @@
     placing = true;
     placeButton.disabled = true;
     placeButton.textContent = 'Placing order…';
+
+    // Tracking: valid payment type and Place order pressed. The "placing" guard
+    // above means a double-click still sends this only once.
+    trackAddPaymentInfo(getCartLines(), getPaymentType(picked.value).name);
 
     const order = placeOrder(chosenShipping.id, picked.value);
     if (!order) {

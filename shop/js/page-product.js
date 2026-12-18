@@ -27,6 +27,9 @@
   document.getElementById('product-price').textContent = formatCents(product.priceCents);
   document.getElementById('product-description').textContent = product.description;
 
+  // Tracking: a real product page was shown (never on "Product not found").
+  trackViewItem(product);
+
   // --- Quantity picker ---
   const input = document.getElementById('qty-input');
   const minus = document.getElementById('qty-decrease');
@@ -53,6 +56,7 @@
     const quantity = setQuantity(input.value);
     message.replaceChildren();
     if (addToCart(product.id, quantity)) {
+      trackAddToCart(product, quantity); // only after the add worked
       message.className = 'message success';
       message.append(
         'Added ' + quantity + ' × ' + product.name + ' to your cart. ',

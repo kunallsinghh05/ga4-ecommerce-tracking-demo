@@ -87,8 +87,12 @@
     const action = button.getAttribute('data-action');
     const product = getProductById(id);
 
-    if (action === 'plus') increaseQuantity(id);
-    else decreaseQuantity(id);
+    // Tracking: one event per press, for one item, only if the cart really changed.
+    if (action === 'plus') {
+      if (increaseQuantity(id)) trackAddToCart(product, 1);
+    } else {
+      if (decreaseQuantity(id)) trackRemoveFromCart(product);
+    }
 
     // Tell screen reader users what changed.
     const line = getCart().find(function (l) { return l.id === id; });
@@ -100,4 +104,8 @@
   });
 
   render(null);
+
+  // Tracking: the cart was shown. Only once on page load, and only if it has items.
+  const startLines = getCartLines();
+  if (startLines.length > 0) trackViewCart(startLines);
 })();

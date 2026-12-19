@@ -3,3 +3,4 @@
 2026-12-18: Step 3 done. Tracking plan written for 10 events, with 24 pass or fail rules.
 2026-12-18: Step 4 done. Demo shop built with 12 products, cart, two-step checkout and its own order list. 55 automated checks passed.
 2026-12-19: Step 5 done. dataLayer pushes added for all 10 events. 95 automated checks passed.
+2026-12-19: Step 6 done. GTM container GTM-W57FRSBS is live with a GA4 base tag, and page views are confirmed in DebugView. Bot check: GA4 Realtime showed the visible browser visit but not the hidden one, so test orders will run in a visible window.

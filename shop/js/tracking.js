@@ -1,6 +1,7 @@
 // tracking.js
-// All tracking code lives here. It only writes to window.dataLayer.
-// There is no GTM, gtag or GA4 code or ID in this shop.
+// All of the shop's own tracking code lives here. It only writes to window.dataLayer.
+// The Google Tag Manager container loaded in each page's <head> reads from it.
+// There is no GA4 ID or GA4 tag in the shop's own code.
 //
 // Field names follow shop/TRACKING_PLAN.md. No event ever holds a name,
 // email, address or any other personal detail.

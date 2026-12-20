@@ -1,0 +1,226 @@
+{
+    "exportFormatVersion": 2,
+    "exportTime": "2026-12-20 01:12:05",
+    "containerVersion": {
+        "path": "accounts/6439025535/containers/328536474/versions/3",
+        "accountId": "6439025535",
+        "containerId": "328536474",
+        "containerVersionId": "3",
+        "name": "v2 - Ecommerce events",
+        "description": "One GA4 event tag sends all 10 ecommerce events from the dataLayer. One regex trigger.",
+        "container": {
+            "path": "accounts/6439025535/containers/328536474",
+            "accountId": "6439025535",
+            "containerId": "328536474",
+            "name": "kunallsinghh05.github.io",
+            "publicId": "GTM-W57FRSBS",
+            "usageContext": [
+                "WEB"
+            ],
+            "fingerprint": "1797643368562",
+            "tagManagerUrl": "https://tagmanager.google.com/#/container/accounts/6439025535/containers/328536474/workspaces?apiLink=container",
+            "features": {
+                "supportUserPermissions": true,
+                "supportEnvironments": true,
+                "supportWorkspaces": true,
+                "supportGtagConfigs": false,
+                "supportBuiltInVariables": true,
+                "supportClients": false,
+                "supportFolders": true,
+                "supportTags": true,
+                "supportTemplates": true,
+                "supportTriggers": true,
+                "supportVariables": true,
+                "supportVersions": true,
+                "supportZones": true,
+                "supportTransformations": false
+            },
+            "tagIds": [
+                "GTM-W57FRSBS"
+            ]
+        },
+        "tag": [
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "tagId": "3",
+                "name": "GA4 - Base tag",
+                "type": "dest_ga",
+                "parameter": [
+                    {
+                        "type": "TEMPLATE",
+                        "key": "destinationId",
+                        "value": "G-MWX6C6VXP6"
+                    }
+                ],
+                "fingerprint": "1797641920189",
+                "firingTriggerId": [
+                    "2147479573"
+                ],
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            },
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "tagId": "9",
+                "name": "GA4 - Ecommerce events",
+                "type": "gaawe",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "sendEcommerceData",
+                        "value": "true"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "getEcommerceDataFrom",
+                        "value": "dataLayer"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "eventName",
+                        "value": "{{Event}}"
+                    },
+                    {
+                        "type": "TEMPLATE",
+                        "key": "measurementIdOverride",
+                        "value": "G-MWX6C6VXP6"
+                    }
+                ],
+                "fingerprint": "1797727429729",
+                "firingTriggerId": [
+                    "8"
+                ],
+                "tagFiringOption": "ONCE_PER_EVENT",
+                "monitoringMetadata": {
+                    "type": "MAP"
+                },
+                "consentSettings": {
+                    "consentStatus": "NOT_SET"
+                }
+            }
+        ],
+        "trigger": [
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "triggerId": "8",
+                "name": "Event - All ecommerce",
+                "type": "CUSTOM_EVENT",
+                "customEventFilter": [
+                    {
+                        "type": "MATCH_REGEX",
+                        "parameter": [
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg0",
+                                "value": "{{_event}}"
+                            },
+                            {
+                                "type": "TEMPLATE",
+                                "key": "arg1",
+                                "value": "^(view_item_list|select_item|view_item|add_to_cart|remove_from_cart|view_cart|begin_checkout|add_shipping_info|add_payment_info|purchase)$"
+                            }
+                        ]
+                    }
+                ],
+                "fingerprint": "1797728166763"
+            }
+        ],
+        "builtInVariable": [
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "type": "PAGE_URL",
+                "name": "Page URL"
+            },
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "type": "PAGE_HOSTNAME",
+                "name": "Page Hostname"
+            },
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "type": "PAGE_PATH",
+                "name": "Page Path"
+            },
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "type": "REFERRER",
+                "name": "Referrer"
+            },
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "type": "EVENT",
+                "name": "Event"
+            }
+        ],
+        "fingerprint": "1797728976143",
+        "tagManagerUrl": "https://tagmanager.google.com/#/versions/accounts/6439025535/containers/328536474/versions/3?apiLink=version",
+        "gtagConfig": [
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "gtagConfigId": "4",
+                "type": "ogt_auto_events",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableOutboundClick",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableScroll",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableDownload",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableHistoryEvents",
+                        "value": "true"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableForm",
+                        "value": "false"
+                    },
+                    {
+                        "type": "BOOLEAN",
+                        "key": "enableVideo",
+                        "value": "true"
+                    }
+                ],
+                "fingerprint": "1797642975462"
+            },
+            {
+                "accountId": "6439025535",
+                "containerId": "328536474",
+                "gtagConfigId": "5",
+                "type": "ogt_1p_data_v2",
+                "parameter": [
+                    {
+                        "type": "BOOLEAN",
+                        "key": "isEnabled",
+                        "value": "false"
+                    }
+                ],
+                "fingerprint": "1797642874995"
+            }
+        ]
+    }
+}

@@ -4,3 +4,6 @@
 2026-12-18: Step 4 done. Demo shop built with 12 products, cart, two-step checkout and its own order list. 55 automated checks passed.
 2026-12-19: Step 5 done. dataLayer pushes added for all 10 events. 95 automated checks passed.
 2026-12-19: Step 6 done. GTM container GTM-W57FRSBS is live with a GA4 base tag, and page views are confirmed in DebugView. Bot check: GA4 Realtime showed the visible browser visit but not the hidden one, so test orders will run in a visible window.
+2026-12-20: Step 7 done. GTM sends the six product and cart events to GA4, using one GA4 event tag and one regex trigger.
+2026-12-20: Step 8 done. The same tag sends the checkout events and purchase. A test purchase arrived in GA4 DebugView with its order number, AUD 18.00 value and 6.95 shipping.
+2026-12-20: Step 9 done. GTM version 3 is published and exported to gtm/.

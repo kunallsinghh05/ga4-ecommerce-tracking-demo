@@ -20,5 +20,9 @@
 
   // Tracking: send the purchase from the saved order. trackPurchase remembers which
   // order numbers were already sent, so a refresh or reopen never sends it twice.
+  // PLANTED FAULT: an attempt to give GA4 a tidy page address for the purchase, built from
+  // order.pagePath, which orders don't have. The page address GA4 receives becomes
+  // "http://<host>undefined", so the purchase can't be tied to the thank-you page.
+  gtag('set', 'page_location', location.origin + order.pagePath);
   trackPurchase(order);
 })();

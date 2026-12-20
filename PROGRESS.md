@@ -8,3 +8,4 @@
 2026-12-20: Step 8 done. The same tag sends the checkout events and purchase. A test purchase arrived in GA4 DebugView with its order number, AUD 18.00 value and 6.95 shipping.
 2026-12-20: Step 9 done. GTM version 3 is published and exported to gtm/.
 2026-12-20: Step 10 done. Saturday's events are in BigQuery, which kept both visible robot visits and neither hidden one. 23 Playwright tests cover 22 of the 24 rules, and 13 of 13 deliberate breaks were caught.
+2026-12-20: Step 11 done. 32 tests now cover all 24 rules, including the page address in the GA4 requests. 17 of 17 deliberate breaks were caught in total.

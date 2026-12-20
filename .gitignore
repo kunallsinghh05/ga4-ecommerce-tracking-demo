@@ -6,3 +6,9 @@ test-results/
 playwright-report/
 blob-report/
 playwright/.cache/
+# Fake GA4 server for the tests: throwaway certificates, keys and Chrome network logs
+*.pem
+*.key
+*.crt
+fake-ga4-cert-*/
+netlog*.json

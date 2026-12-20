@@ -1,0 +1,11 @@
+{
+  "name": "ga4-ecommerce-tracking-demo",
+  "private": true,
+  "description": "Practice project: GA4 ecommerce tracking on a made-up shop, with Playwright tests for the dataLayer.",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

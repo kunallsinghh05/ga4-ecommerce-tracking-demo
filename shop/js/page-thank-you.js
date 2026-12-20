@@ -20,5 +20,6 @@
 
   // Tracking: send the purchase from the saved order. trackPurchase remembers which
   // order numbers were already sent, so a refresh or reopen never sends it twice.
-  trackPurchase(order);
+  // PLANTED FAULT: orders with Express shipping never send a purchase.
+  if (order.shippingOption !== 'Express') trackPurchase(order);
 })();

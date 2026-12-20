@@ -124,7 +124,7 @@ function trackAddPaymentInfo(lines, paymentName) {
 function trackPurchase(order) {
   const sent = readStorage(SENT_PURCHASES_KEY, []);
   const sentList = Array.isArray(sent) ? sent : [];
-  // PLANTED FAULT: the check for purchases already sent was removed.
+  if (sentList.indexOf(order.orderNumber) !== -1) return;
 
   pushEcommerce('purchase', {
     transaction_id: order.orderNumber,

@@ -1,0 +1,61 @@
+# Runs all Playwright tests on GitHub's standard free Linux runner.
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:   # the "Run workflow" button on the Actions tab
+
+# Read-only access to the repo. No secrets or API keys are used.
+permissions:
+  contents: read
+
+jobs:
+  playwright:
+    name: Playwright tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - name: Install exactly what package-lock.json lists
+        run: npm ci
+
+      - name: Install Chromium only (with the Linux libraries it needs)
+        run: npx playwright install --with-deps chromium
+
+      - name: Run all tests
+        run: npx playwright test
+
+      # Only when a test failed: make sure the report holds no certificates, keys or
+      # Chrome network logs before it is saved. (The fake GA4 server keeps its certificate in
+      # memory and the network logs are written to test-results/, which is never uploaded.)
+      - name: Remove anything sensitive from the report
+        if: failure()
+        run: |
+          if [ -d playwright-report ]; then
+            find playwright-report -type f \( -iname '*.pem' -o -iname '*.key' -o -iname '*.crt' -o -iname '*netlog*' \) -print -delete
+            if grep -rIlE 'BEGIN ([A-Z]+ )?(PRIVATE KEY|CERTIFICATE)' playwright-report; then
+              echo "::error::The report contained certificate or key text, so it will not be saved."
+              rm -rf playwright-report
+            fi
+          fi
+
+      - name: Save the Playwright report for 7 days
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7
+          if-no-files-found: ignore

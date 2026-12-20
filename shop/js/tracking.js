@@ -129,7 +129,8 @@ function trackPurchase(order) {
   pushEcommerce('purchase', {
     transaction_id: order.orderNumber,
     currency: CURRENCY,
-    value: centsToDollars(order.productTotalCents),
+    // PLANTED FAULT: value wrongly includes shipping.
+    value: centsToDollars(order.productTotalCents + order.shippingChargeCents),
     shipping: centsToDollars(order.shippingChargeCents),
     items: order.items.map(function (item) {
       return trackingItem(item.id, item.name, item.category, item.priceCents, item.quantity);

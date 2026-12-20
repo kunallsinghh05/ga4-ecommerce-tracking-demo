@@ -5,3 +5,5 @@
 The badge shows whether all the Playwright tests passed on GitHub Actions the last time they ran on the main branch.
 
 A practice project for learning GA4 ecommerce tracking, with a GA4 property exporting daily to a BigQuery sandbox. The placeholder shop lives in `shop/` and is published with GitHub Pages; progress is logged in `PROGRESS.md`.
+
+Four tracking faults were planted in separate pull requests to prove the tests catch them. See [tests/PLANTED_FAULTS.md](tests/PLANTED_FAULTS.md).

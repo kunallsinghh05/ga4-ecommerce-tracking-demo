@@ -10,3 +10,5 @@
 2026-12-20: Step 10 done. Saturday's events are in BigQuery, which kept both visible robot visits and neither hidden one. 23 Playwright tests cover 22 of the 24 rules, and 13 of 13 deliberate breaks were caught.
 2026-12-20: Step 11 done. 32 tests now cover all 24 rules, including the page address in the GA4 requests. 17 of 17 deliberate breaks were caught in total.
 2026-12-20: Step 12 done. GitHub Actions runs all 32 tests on every push. Three runs in a row passed, taking about 1 minute 20 seconds each.
+2026-12-21: Step 13 done. Duplicated and missing transactions were planted in separate pull requests, and the tests caught both.
+2026-12-21: Step 14 done. Missing page location and a revenue mismatch were planted the same way, and the tests caught both. All four planted faults are caught.

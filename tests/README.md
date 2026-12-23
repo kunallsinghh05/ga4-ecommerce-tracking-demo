@@ -52,7 +52,7 @@ Every test name starts with the rule it checks, for example "P4: the purchase re
 
 ## How test data is kept away from the real GA4
 
-Playwright can intercept a page's requests, but not reliably the ones sent as a page closes. Early on, a few of those slipped past and reached GA4. So these tests block at a lower level:
+Playwright can intercept a page's requests, but not reliably the ones sent as a page closes. Early on, a few of those may have slipped past and reached GA4. A BigQuery check on 21 December found 0 events from the local test address. So these tests block at a lower level:
 
 1. **Block by default.** The test browser is told that every web address lives on a fake server on your computer. The only exceptions are www.googletagmanager.com, so the real container can load, and the local copy of the shop. So even an address GA4 might switch to can't reach the internet. (GA4 really does this: when its usual address fails, it tries `www.google.com/g/collect` instead.)
 2. **The fake server answers everything.** It reads and keeps every request, answers GA4 requests with "204 No Content" like the real GA4, and marks every answer with a header (`x-fake-ga4: 1`). It speaks HTTPS using a self-signed certificate made fresh for each run in a temporary folder and deleted afterwards. Certificates, keys and network logs are listed in `.gitignore`. Only these tests tell Chrome to accept that certificate; the dataLayer tests don't.

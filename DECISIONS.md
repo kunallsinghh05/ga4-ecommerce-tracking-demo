@@ -40,7 +40,7 @@ Dead ends are marked **Dead end**.
 
 **What I tried (dead end):** The AI coach's instructions named an older GTM tag type. GTM no longer offers it.
 
-**What I chose:** The Google tag type that GTM offers now. This is "GA4 - Base tag" in the container export.
+**What I chose:** The "Google Analytics" tag type that GTM offers now. This is "GA4 - Base tag" (type `dest_ga`) in the container export.
 
 **Why:** It is the type the real GTM screen offers. I caught the problem by checking the real screens instead of following the instructions as written.
 

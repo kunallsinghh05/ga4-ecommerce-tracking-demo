@@ -4,7 +4,7 @@
 
 ## Tags
 
-- **GA4 - Base tag** (Google tag, type `dest_ga`): loads GA4 for the measurement ID G-MWX6C6VXP6. It fires once per event on GTM's built-in trigger "Initialization - All Pages" (trigger ID 2147479573). Built-in triggers aren't listed in the export, so the name was confirmed in the GTM interface.
+- **GA4 - Base tag** (Google Analytics tag, type `dest_ga`): loads GA4 for the measurement ID G-MWX6C6VXP6. It fires once per event on GTM's built-in trigger "Initialization - All Pages" (trigger ID 2147479573). Built-in triggers aren't listed in the export, so the name was confirmed in the GTM interface.
 - **GA4 - Ecommerce events** (GA4 event tag, type `gaawe`): sends an event to G-MWX6C6VXP6 using the dataLayer event name (`{{Event}}`) as the GA4 event name, with "send ecommerce data" turned on and the data taken from the dataLayer. It fires on the trigger below.
 
 ## Trigger

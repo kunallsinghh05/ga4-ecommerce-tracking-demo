@@ -17,7 +17,7 @@ Each commit ran the tests twice (once for the push and once for the pull request
 
 **What went wrong:** The shop remembers which orders it has already sent to GA4, so a refreshed thank-you page doesn't send the purchase again. The fault removed that check. Every time the thank-you page loaded, the same order was sent as a new purchase.
 
-**What it would cost a business:** Revenue and order counts in GA4 would be too high, because any customer who refreshed, bookmarked or reopened the thank-you page would count again. Conversion rates would look better than they are, and ad platforms fed from GA4 would be told about sales that didn't happen, so budget would go to campaigns that seem to work better than they do.
+**What it would cost a business:** Any customer who refreshed, bookmarked or reopened the thank-you page would send the same order again. GA4's own reports may hide the problem, because GA4 removes repeat purchases with the same transaction ID from the same user on web streams ([Google's help page](https://support.google.com/analytics/answer/12313109)). But the raw BigQuery export could still hold every copy, and other tools that read the purchase event may count it again. Revenue, order counts and conversion rates built from that data would be too high, so budget could go to campaigns that seem to work better than they do.
 
 **Tests that caught it (2):**
 - P6: refreshing or reopening the thank-you page sends no second purchase. The dataLayer held 3 purchases for one order instead of 1.

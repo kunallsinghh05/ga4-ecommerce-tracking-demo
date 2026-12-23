@@ -119,4 +119,4 @@ These are places where a test could pass even though the tracking is wrong, or t
 9. **C6 can't see personal details inside an allowed field.** It blocks any `@` and any field the plan doesn't list, but it couldn't tell if a customer's name ended up inside an allowed field such as `item_name`. The shop collects no personal details today.
 10. **C4 only covers the actions it lists.** It doesn't check the browser's Back and Forward buttons, typing into the quantity picker, or opening a product in a new tab with Cmd-click or middle-click.
 11. **E7 and P6 only look within one browser.** A cart saved from an earlier visit, or a different browser, isn't tested.
-12. **Only hidden Chromium is tested.** The tests don't run in Safari or Firefox, in a visible window, or on a real phone. They are written to work on Linux for GitHub Actions, but haven't been run there yet.
+12. **Only hidden Chromium is tested.** The tests don't run in Safari or Firefox, in a visible window, or on a real phone. They run on Linux through GitHub Actions on every push.

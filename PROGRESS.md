@@ -12,3 +12,6 @@
 2026-12-20: Step 12 done. GitHub Actions runs all 32 tests on every push. Three runs in a row passed, taking about 1 minute 20 seconds each.
 2026-12-21: Step 13 done. Duplicated and missing transactions were planted in separate pull requests, and the tests caught both.
 2026-12-21: Step 14 done. Missing page location and a revenue mismatch were planted the same way, and the tests caught both. All four planted faults are caught.
+2026-12-21: Step 15 done. Five test orders placed by hand and one by an AI shopper (Claude in Chrome), covering both shipping options and both payment types.
+2026-12-23: Step 16 done. BigQuery checks show 6 orders, each sent once with the right revenue and shipping, and no email addresses found. One add_payment_info was recorded twice and is handled by counting unique events.
+2026-12-23: Step 17 done. All 7 tracked orders match the shop's order list.

@@ -17,3 +17,20 @@
 - **First-party data** (`ogt_1p_data_v2`): turned off.
 
 The container has no user-defined variables. It uses five built-in ones: Page URL, Page Hostname, Page Path, Referrer and Event.
+
+## Naming pattern
+
+Names follow the pattern **[platform or type] - [what it covers]**. For example:
+
+- Tag: "GA4 - Ecommerce events"
+- Trigger: "Event - All ecommerce"
+- A future data layer variable: "DLV - payment_type"
+
+The existing names already fit this pattern. The pattern was written down on 23 December 2026, after the container was built.
+
+## What I kept simple
+
+- One GA4 event tag for all 10 ecommerce events, instead of ten tags.
+- One trigger for all 10 events, instead of ten triggers.
+- No custom (user-defined) variables.
+- Automatic form tracking turned off.

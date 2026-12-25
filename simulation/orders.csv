@@ -1,0 +1,15 @@
+visit,order_number,time,items,product_total,shipping_option,shipping_charge,payment_type,grand_total
+G3-1,NN-20261225-889BT5,"25/12/2026, 1:04:59 pm",Inkwell Fountain Pen × 1,$34.00,Standard,$6.95,Demo wallet,$40.95
+G3-2,NN-20261225-HVNN2S,"25/12/2026, 1:05:45 pm","Pocket Lined Notebooks, 2-pack × 1",$9.95,Standard,$6.95,Demo invoice,$16.90
+G3-3,NN-20261225-WS6D5A,"25/12/2026, 1:06:27 pm",Week-to-View Desk Planner × 1,$22.00,Standard,$6.95,Demo wallet,$28.95
+G3-4,NN-20261225-MMH59S,"25/12/2026, 1:07:11 pm",Fineliner Set of 6 × 1,$14.95,Standard,$6.95,Demo invoice,$21.90
+G3-5,NN-20261225-ZD4WJV,"25/12/2026, 1:07:53 pm","Brass Paper Clips, Tin of 50 × 1",$6.50,Standard,$6.95,Demo wallet,$13.45
+G3-6,NN-20261225-JVQUK5,"25/12/2026, 1:08:38 pm",Clamp Desk Lamp × 1,$59.00,Express,$12.95,Demo invoice,$71.95
+G3-7,NN-20261225-B98MEX,"25/12/2026, 1:09:22 pm",Gumleaf A5 Dot Grid Notebook × 1,$16.95,Express,$12.95,Demo wallet,$29.90
+G4-1,NN-20261225-5Q2HJH,"25/12/2026, 1:10:20 pm","Ridge Ballpoint Pen × 3, Pocket Lined Notebooks, 2-pack × 1",$23.45,Standard,$6.95,Demo invoice,$30.40
+G4-2,NN-20261225-NLPKFM,"25/12/2026, 1:11:12 pm","Wattle Gel Pens, 3-pack × 2, Bamboo Pen Cup × 1",$30.85,Express,$12.95,Demo wallet,$43.80
+G4-3,NN-20261225-GHHFZJ,"25/12/2026, 1:12:21 pm","Fineliner Set of 6 × 1, Saltbush A4 Spiral Sketchbook × 2, Brass Paper Clips, Tin of 50 × 4",$79.95,Standard,$6.95,Demo wallet,$86.90
+G4-4,NN-20261225-LCTUJS,"25/12/2026, 1:13:19 pm","Inkwell Fountain Pen × 1, Week-to-View Desk Planner × 1",$56.00,Express,$12.95,Demo invoice,$68.95
+G4-5,NN-20261225-6WBJ47,"25/12/2026, 1:14:07 pm",Gumleaf A5 Dot Grid Notebook × 2,$33.90,Standard,$6.95,Demo invoice,$40.85
+G4-6,NN-20261225-DC4EKU,"25/12/2026, 1:15:03 pm","Clamp Desk Lamp × 1, Brass Paper Clips, Tin of 50 × 2",$72.00,Express,$12.95,Demo wallet,$84.95
+G4-7,NN-20261225-WK2BPS,"25/12/2026, 1:16:15 pm","Pocket Lined Notebooks, 2-pack × 3, Ridge Ballpoint Pen × 2, Wattle Gel Pens, 3-pack × 1",$47.80,Standard,$6.95,Demo wallet,$54.75

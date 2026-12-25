@@ -1,0 +1,3 @@
+campaign,group,visit,outcome,order_number,start_melbourne,end_melbourne,status
+sim_trial,trial,T-1,"viewed NN-011, left",,2026-12-25 12:51:05,2026-12-25 12:51:25,ok
+sim_trial,trial,T-2,"ordered NN-004x2 NN-009x1, express, demo_invoice",NN-20261225-63AHJY,2026-12-25 12:51:29,2026-12-25 12:52:24,ok

@@ -1,0 +1,29 @@
+campaign,group,visit,outcome,order_number,start_melbourne,end_melbourne,status
+sim_20261225,1,G1-1,"viewed NN-011, left",,2026-12-25 12:58:37,2026-12-25 12:58:56,ok
+sim_20261225,1,G1-2,"viewed NN-011, left",,2026-12-25 12:58:58,2026-12-25 12:59:15,ok
+sim_20261225,1,G1-3,"viewed NN-011, left",,2026-12-25 12:59:18,2026-12-25 12:59:37,ok
+sim_20261225,1,G1-4,"viewed NN-011, left",,2026-12-25 12:59:40,2026-12-25 13:00:00,ok
+sim_20261225,1,G1-5,"viewed NN-011, left",,2026-12-25 13:00:03,2026-12-25 13:00:20,ok
+sim_20261225,1,G1-6,"viewed NN-011, left",,2026-12-25 13:00:24,2026-12-25 13:00:41,ok
+sim_20261225,1,G1-7,"viewed NN-011, left",,2026-12-25 13:00:43,2026-12-25 13:01:01,ok
+sim_20261225,2,G2-1,"added NN-001x1, left at cart",,2026-12-25 13:01:04,2026-12-25 13:01:26,ok
+sim_20261225,2,G2-2,"added NN-005x1, left at cart",,2026-12-25 13:01:28,2026-12-25 13:01:50,ok
+sim_20261225,2,G2-3,"added NN-009x1, left at cart",,2026-12-25 13:01:53,2026-12-25 13:02:16,ok
+sim_20261225,2,G2-4,"added NN-002x1, left after checkout opened",,2026-12-25 13:02:19,2026-12-25 13:02:49,ok
+sim_20261225,2,G2-5,"added NN-007x1, left after checkout opened",,2026-12-25 13:02:53,2026-12-25 13:03:20,ok
+sim_20261225,2,G2-6,"added NN-010x1, left after shipping (standard)",,2026-12-25 13:03:22,2026-12-25 13:03:53,ok
+sim_20261225,2,G2-7,"added NN-012x1, left after shipping (express)",,2026-12-25 13:03:57,2026-12-25 13:04:30,ok
+sim_20261225,3,G3-1,"ordered NN-003x1, standard, demo_wallet",NN-20261225-889BT5,2026-12-25 13:04:34,2026-12-25 13:05:15,ok
+sim_20261225,3,G3-2,"ordered NN-006x1, standard, demo_invoice",NN-20261225-HVNN2S,2026-12-25 13:05:19,2026-12-25 13:06:00,ok
+sim_20261225,3,G3-3,"ordered NN-008x1, standard, demo_wallet",NN-20261225-WS6D5A,2026-12-25 13:06:02,2026-12-25 13:06:43,ok
+sim_20261225,3,G3-4,"ordered NN-004x1, standard, demo_invoice",NN-20261225-MMH59S,2026-12-25 13:06:46,2026-12-25 13:07:24,ok
+sim_20261225,3,G3-5,"ordered NN-010x1, standard, demo_wallet",NN-20261225-ZD4WJV,2026-12-25 13:07:27,2026-12-25 13:08:08,ok
+sim_20261225,3,G3-6,"ordered NN-012x1, express, demo_invoice",NN-20261225-JVQUK5,2026-12-25 13:08:12,2026-12-25 13:08:52,ok
+sim_20261225,3,G3-7,"ordered NN-005x1, express, demo_wallet",NN-20261225-B98MEX,2026-12-25 13:08:56,2026-12-25 13:09:38,ok
+sim_20261225,4,G4-1,"ordered NN-001x3 NN-006x1, standard, demo_invoice",NN-20261225-5Q2HJH,2026-12-25 13:09:40,2026-12-25 13:10:35,ok
+sim_20261225,4,G4-2,"ordered NN-002x2 NN-009x1, express, demo_wallet",NN-20261225-NLPKFM,2026-12-25 13:10:37,2026-12-25 13:11:27,ok
+sim_20261225,4,G4-3,"ordered NN-004x1 NN-007x2 NN-010x4, standard, demo_wallet",NN-20261225-GHHFZJ,2026-12-25 13:11:31,2026-12-25 13:12:36,ok
+sim_20261225,4,G4-4,"ordered NN-003x1 NN-008x1, express, demo_invoice",NN-20261225-LCTUJS,2026-12-25 13:12:38,2026-12-25 13:13:34,ok
+sim_20261225,4,G4-5,"ordered NN-005x2, standard, demo_invoice",NN-20261225-6WBJ47,2026-12-25 13:13:37,2026-12-25 13:14:21,ok
+sim_20261225,4,G4-6,"ordered NN-012x1 NN-010x2, express, demo_wallet",NN-20261225-DC4EKU,2026-12-25 13:14:24,2026-12-25 13:15:19,ok
+sim_20261225,4,G4-7,"ordered NN-006x3 NN-001x2 NN-002x1, standard, demo_wallet",NN-20261225-WK2BPS,2026-12-25 13:15:23,2026-12-25 13:16:30,ok

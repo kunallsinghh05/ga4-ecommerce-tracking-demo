@@ -16,3 +16,5 @@
 2026-12-23: Step 16 done. BigQuery checks show 6 orders, each sent once with the right revenue and shipping, and no email addresses found. One add_payment_info was recorded twice and is handled by counting unique events.
 2026-12-23: Step 17 done. All 7 tracked orders match the shop's order list.
 2026-12-23: Step 18 done. README rewritten and AI shopper summary added.
+2026-12-25: Step 19 done. A script ran 28 planned visits through the live shop, with the expected totals written first.
+2026-12-29: Step 20 done. Simulation results checked in BigQuery, and all expected totals the queries check matched. One extra add_shipping_info row is most likely one message recorded twice.

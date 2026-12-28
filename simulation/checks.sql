@@ -84,3 +84,18 @@ JOIN sim_visitors USING (user_pseudo_id)
 WHERE e.event_name = 'purchase'
 GROUP BY e.ecommerce.transaction_id
 ORDER BY e.ecommerce.transaction_id;
+
+-- 5. Why Standard has 11 add_shipping_info rows for 10 visitors: every visitor with more than one row.
+--    Added on 29 December 2026, after the results, to investigate the extra row. See RESULTS.md.
+--    Unlike queries 1 to 4, this looks at every visitor in the table, not only the simulation's.
+SELECT
+  user_pseudo_id,
+  FORMAT_TIMESTAMP('%H:%M:%E6S', TIMESTAMP_MICROS(event_timestamp), 'Australia/Melbourne') AS melbourne_time,
+  (SELECT value.string_value FROM UNNEST(event_params) WHERE key = 'shipping_tier') AS shipping_tier,
+  batch_page_id,
+  batch_ordering_id,
+  batch_event_index
+FROM `shop-analytics-518106.analytics_570876101.events_20261225`
+WHERE event_name = 'add_shipping_info'
+QUALIFY COUNT(*) OVER (PARTITION BY user_pseudo_id) > 1
+ORDER BY user_pseudo_id, event_timestamp;

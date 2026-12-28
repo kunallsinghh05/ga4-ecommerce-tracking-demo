@@ -85,3 +85,23 @@ On 21 December I checked the 20 December BigQuery table and found 0 events from 
 **What I chose:** Reports count unique events: a row counts once for each combination of user_pseudo_id, batch_page_id, batch_ordering_id and batch_event_index. This gives 6.
 
 **Why:** Counting unique events gives one add_payment_info per checkout. Purchases and revenue are not affected. Details are in [bigquery/RESULTS.md](bigquery/RESULTS.md).
+
+## 25 December 2026: Planned visits with the expected totals set in advance
+
+**Problem:** I wanted to know whether the measuring counts what really happened. I can only check that if I already know the correct answer.
+
+**Options:** Look at whatever visits the shop happens to get, or run visits that I plan myself.
+
+**What I chose:** A script ran 28 planned visits through the live shop. The expected totals were written before any visit ran and committed before the BigQuery results were available.
+
+**Why:** With real visitors I would not know the right numbers, so I could not tell a correct count from a wrong one. Setting the totals first also means I could not change them to fit the results. This is scripted data, so it says nothing about how real people shop. The plan is in [simulation/PLAN.md](simulation/PLAN.md).
+
+## 29 December 2026: The extra add_shipping_info row
+
+**Problem:** The simulation has 11 add_shipping_info rows for Standard shipping, but only 10 visitors chose it.
+
+**What I tried:** I ran one more query that lists every visitor with more than one add_shipping_info. One visitor's was recorded twice, about 0.18 seconds apart, with identical batch IDs (page 1798164375620, ordering 4, event index 1). The visitor's first-visit time matches visit G3-3. This is most likely one message recorded twice, like the double add_payment_info on 21 December, but it isn't proven.
+
+**What I chose:** I kept the expected totals unchanged and wrote the extra row up as a finding.
+
+**Why:** The expected totals count visitors, not rows, so 10 is still the right answer and BigQuery gives 10. Changing the totals after seeing the results would defeat the point of setting them first. Details are in [simulation/RESULTS.md](simulation/RESULTS.md).

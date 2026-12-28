@@ -18,3 +18,4 @@
 2026-12-23: Step 18 done. README rewritten and AI shopper summary added.
 2026-12-25: Step 19 done. A script ran 28 planned visits through the live shop, with the expected totals written first.
 2026-12-29: Step 20 done. Simulation results checked in BigQuery, and all expected totals the queries check matched. One extra add_shipping_info row is most likely one message recorded twice.
+2026-12-29: Step 21 done. The shop was renamed to The Stationery. The NN- codes in product IDs and order numbers were kept.

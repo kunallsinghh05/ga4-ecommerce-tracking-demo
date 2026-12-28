@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/kunallsinghh05/ga4-ecommerce-tracking-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/kunallsinghh05/ga4-ecommerce-tracking-demo/actions/workflows/tests.yml)
 
-I built GA4 ecommerce tracking for Numbat and Nib, a made-up desk and stationery shop, and then tested it. I planted four tracking faults and the tests caught all four. All 7 tracked orders in BigQuery match the shop's own order list.
+I built GA4 ecommerce tracking for The Stationery, a made-up shop that sells pens, notebooks and desk items, and then tested it. I planted four tracking faults and the tests caught all four. All 7 tracked orders in BigQuery match the shop's own order list.
 
 - **Live shop:** <https://kunallsinghh05.github.io/ga4-ecommerce-tracking-demo/shop/>
 - **How I think:** [DECISIONS.md](DECISIONS.md) is the best place to see this. It covers the main choices I made, the reasons for them and the dead ends.

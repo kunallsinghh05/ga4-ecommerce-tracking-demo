@@ -1,6 +1,6 @@
-# Tracking plan: Numbat and Nib
+# Tracking plan: The Stationery
 
-Numbat and Nib is a made-up desk and stationery shop. This is a practice project. Every rule is a pass or fail check, and the automated tests are written from this list.
+The Stationery is a made-up shop that sells pens, notebooks and desk items. This is a practice project. Every rule is a pass or fail check, and the automated tests are written from this list.
 
 ## Client questions
 

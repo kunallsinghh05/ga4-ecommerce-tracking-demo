@@ -21,7 +21,7 @@
   document.getElementById('list-name').textContent = list.name;
   document.getElementById('list-count').textContent =
     products.length + (products.length === 1 ? ' product' : ' products');
-  if (list.category) document.title = list.name + ' | Numbat and Nib';
+  if (list.category) document.title = list.name + ' | The Stationery';
 
   // One card per product. The grid also records which list it shows.
   const grid = document.getElementById('product-grid');

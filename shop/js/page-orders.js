@@ -31,7 +31,7 @@
   button.addEventListener('click', function () {
     const blob = new Blob([ordersToCsv(getOrders())], { type: 'text/csv;charset=utf-8' });
     const url = URL.createObjectURL(blob);
-    const link = el('a', { href: url, download: 'numbat-and-nib-orders.csv' });
+    const link = el('a', { href: url, download: 'the-stationery-orders.csv' });
     document.body.appendChild(link);
     link.click();
     link.remove();

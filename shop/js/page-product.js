@@ -17,7 +17,7 @@
     return;
   }
 
-  document.title = product.name + ' | Numbat and Nib';
+  document.title = product.name + ' | The Stationery';
   const area = document.getElementById('product-area');
   area.hidden = false;
   area.setAttribute('data-item-id', product.id);

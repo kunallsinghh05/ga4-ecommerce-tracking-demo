@@ -19,12 +19,14 @@ The expected totals are from [PLAN.md](PLAN.md). They were written before any vi
 | Visitors reaching purchase | 14 | 14 | Yes |
 | add_shipping_info: Standard (visitors) | 10 | 10 | Yes |
 | add_shipping_info: Express (visitors) | 6 | 6 | Yes |
+| Purchases paid by Demo wallet | 8 | 8 | Yes |
+| Purchases paid by Demo invoice | 6 | 6 | Yes |
 | Purchase revenue (products only) | $507.30 | $507.30 | Yes |
 | Purchase shipping | $127.30 | $127.30 | Yes |
 
 All 28 planned visitors are in the table.
 
-PLAN.md also expects 8 purchases paid by Demo wallet and 6 by Demo invoice. [orders.csv](orders.csv) shows that split, but none of the queries check payment type, so it is not confirmed in BigQuery.
+Queries 1 to 4 did not check payment type, so I added query 6 later the same day. It counts the visitors who placed an order by the payment type in their add_payment_info event: 8 for Demo wallet (8 event rows) and 6 for Demo invoice (6 event rows). Both match PLAN.md and [orders.csv](orders.csv).
 
 ## 1. Which products are viewed but not bought?
 

@@ -21,7 +21,7 @@ Shop → dataLayer → Google Tag Manager → GA4 → BigQuery (daily export)
 | Planted faults | 4 of 4 caught: duplicated transactions, missing transactions, missing page location and a revenue mismatch | [tests/PLANTED_FAULTS.md](tests/PLANTED_FAULTS.md) |
 | BigQuery checks | Each of the 6 orders on 21 December was sent once, with the right revenue and shipping. No email addresses found. 7 of 7 tracked orders match the order list | [bigquery/RESULTS.md](bigquery/RESULTS.md), [bigquery/checks.sql](bigquery/checks.sql) |
 | AI shopper | Claude in Chrome placed an order on the live shop without getting stuck, and it appears correctly in BigQuery. It also reported six possible problems with the shop | [AI_SHOPPER.md](AI_SHOPPER.md) |
-| Shopper simulation | A script ran 28 planned visits with the expected totals set in advance, and every total checked in BigQuery matched. This is scripted data: it tests the measuring, not how real people shop | [simulation/README.md](simulation/README.md), [simulation/RESULTS.md](simulation/RESULTS.md) |
+| Shopper simulation | A script ran 28 planned visits with the expected totals set in advance, and all 13 matched in BigQuery. This is scripted data: it tests the measuring, not how real people shop | [simulation/README.md](simulation/README.md), [simulation/RESULTS.md](simulation/RESULTS.md) |
 
 ## How I used AI
 

@@ -99,3 +99,28 @@ FROM `shop-analytics-518106.analytics_570876101.events_20261225`
 WHERE event_name = 'add_shipping_info'
 QUALIFY COUNT(*) OVER (PARTITION BY user_pseudo_id) > 1
 ORDER BY user_pseudo_id, event_timestamp;
+
+-- 6. Which payment type buyers used: simulation visitors who placed an order, by payment_type in add_payment_info.
+--    Added on 29 December 2026, after the first results, because queries 1 to 4 did not check payment type.
+--    Expected: Demo wallet 8 buyers, Demo invoice 6 buyers.
+WITH sim_visitors AS (
+  SELECT DISTINCT user_pseudo_id
+  FROM `shop-analytics-518106.analytics_570876101.events_20261225`, UNNEST(event_params) AS param
+  WHERE param.key = 'page_location'
+    AND STRPOS(param.value.string_value, 'utm_campaign=sim_20261225') > 0
+),
+buyers AS (
+  SELECT DISTINCT e.user_pseudo_id
+  FROM `shop-analytics-518106.analytics_570876101.events_20261225` AS e
+  JOIN sim_visitors USING (user_pseudo_id)
+  WHERE e.event_name = 'purchase'
+)
+SELECT
+  (SELECT value.string_value FROM UNNEST(e.event_params) WHERE key = 'payment_type') AS payment_type,
+  COUNT(DISTINCT e.user_pseudo_id) AS buyers,
+  COUNT(*) AS event_rows
+FROM `shop-analytics-518106.analytics_570876101.events_20261225` AS e
+JOIN buyers USING (user_pseudo_id)
+WHERE e.event_name = 'add_payment_info'
+GROUP BY payment_type
+ORDER BY buyers DESC;
